@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F0EFE6;
+  --color-paper-raised: #FAF9F3;
+  --color-ink: #1B2420;
+  --color-ink-soft: #4B564F;
+  --color-brass: #B08D3E;
+  --color-brass-dark: #8C6F2E;
+  --color-ledger-red: #A13D3D;
+  --color-line: #D8D5C6;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.ledger-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.ledger-line .leader {
+  flex: 1;
+  border-bottom: 1px dotted var(--color-line);
+  margin-bottom: 4px;
+  min-width: 1rem;
+}
+
+.font-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
