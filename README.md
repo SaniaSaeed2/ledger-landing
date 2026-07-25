@@ -4,7 +4,7 @@
 
 A responsive SaaS landing page for **Ledger**, an invoicing product for freelancers. Component-based UI, consistent design system, no backend.
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:**https://ledger-landing-tau.vercel.app/
 
 ## Tech stack
 
